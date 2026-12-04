@@ -4,8 +4,8 @@ fields:
   text:
     type: textarea
   accounts:
-    label: Accounts field
-    type: accounts
+    label: Account picker
+    type: accountpicker
     help: Admin users should not appear in the picker. Select a user, save, and reload to check that the selection was kept.
   pages:
     type: pagelist

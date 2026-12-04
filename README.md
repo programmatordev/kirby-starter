@@ -228,13 +228,13 @@ return [
 
 To change the role permissions, edit the files in `site/blueprints/users`.
 
-### Accounts Field
+### Account Picker
 
-Use the `accounts` field to select non-admin users:
+Use the `accountpicker` field to select non-admin users:
 
 ```yaml
 assignees:
-  type: accounts
+  type: accountpicker
 ```
 
 Use Kirby's native `userpicker` field when admin users should also be available.

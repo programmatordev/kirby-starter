@@ -1,11 +1,11 @@
 <?php
 
-use Programmatordev\PanelExtended\AccountsField;
+use Programmatordev\PanelExtended\AccountPickerField;
 
 load([
-    AccountsField::class => 'fields/AccountsField.php',
+    AccountPickerField::class => 'fields/AccountPickerField.php',
 ], __DIR__);
 
 return [
-    'accounts' => AccountsField::class,
+    'accountpicker' => AccountPickerField::class,
 ];

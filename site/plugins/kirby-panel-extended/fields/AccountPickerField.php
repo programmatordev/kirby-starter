@@ -4,7 +4,7 @@ namespace Programmatordev\PanelExtended;
 
 use Kirby\Form\Field\UserPickerField;
 
-class AccountsField extends UserPickerField
+class AccountPickerField extends UserPickerField
 {
     public function query(): string
     {
