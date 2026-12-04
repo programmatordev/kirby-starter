@@ -2,7 +2,9 @@
 
 use Programmatordev\PanelExtended\AccountsField;
 
-require_once __DIR__ . '/fields/AccountsField.php';
+load([
+    AccountsField::class => 'fields/AccountsField.php',
+], __DIR__);
 
 return [
     'accounts' => AccountsField::class,
