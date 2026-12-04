@@ -43,7 +43,7 @@ A very (very!) opinionated Kirby starter.
 
 ## Kirby and PHP
 
-This starter uses [Kirby 6](https://getkirby.com/releases/6/) and requires PHP 8.4 or newer.
+This starter uses [Kirby 6](https://getkirby.com/releases/6/) and requires PHP 8.4.1 or newer.
 
 ## Get Started
 
