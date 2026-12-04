@@ -1,6 +1,6 @@
 # Kirby Starter
 
-A very (very!) opinionated [Kirby CMS](https://getkirby.com/) starter.
+A very (very!) opinionated Kirby starter.
 
 > [!IMPORTANT]
 > This project is intended for internal use.
@@ -20,6 +20,7 @@ A very (very!) opinionated [Kirby CMS](https://getkirby.com/) starter.
 
 ## Documentation
 
+- [Kirby and PHP](#kirby-and-php)
 - [Get Started](#get-started)
 - [Development](#development)
   - [Kirby CLI](#kirby-cli)
@@ -40,13 +41,17 @@ A very (very!) opinionated [Kirby CMS](https://getkirby.com/) starter.
 - [License](#license)
 - [Acknowledgments](#acknowledgments)
 
+## Kirby and PHP
+
+This starter uses [Kirby 6](https://getkirby.com/releases/6/) and requires PHP 8.4 or newer.
+
 ## Get Started
 
-Before starting, install [DDEV](https://ddev.com/get-started/) by following its setup instructions.
+Before starting, install [DDEV](https://ddev.com/get-started/).
 
-**1. Download the project**
+**1. Get the project**
 
-Download this project to a directory of your choice.
+Clone the repository, or download and extract it. If you download it, run `git init` in the extracted directory so the PHP lint and deployment checks can find project files.
 
 **2. Start DDEV and install the dependencies**
 
@@ -62,7 +67,7 @@ ddev npm ci
 
 **3. Create the environment file**
 
-Copy the existing `.env.example` file to `.env` in your project root:
+Copy `.env.example` to `.env`, then run the [secret generator](#generate-security-secrets) to create the security secrets for this installation:
 
 ```bash
 cp .env.example .env
@@ -204,11 +209,11 @@ The PNG is automatically resized to 96 × 96 pixels for the standard favicon and
 
 By default, these three user roles are available:
 
-- `admin` all permissions (exclusive for developers);
-- `owner` same as the `admin` role, but with **no access** to the `system` and `languages` panels;
-- `editor` same as the `owner` role, but with **no access** to the `users` panel.
+- `admin`: Full access. Reserved for developers.
+- `owner`: Can manage content and access the Users section, but not Languages or System.
+- `editor`: Can manage content, but cannot access the Users, Languages, or System sections.
 
-Because the `admin` role is intended for developers only, admin users do not appear in the `users` panel or searches and cannot be accessed by other roles.
+Owners and editors cannot change user roles or delete users. By default, non-admins do not see admin accounts in the Panel's Users section or user search. Direct Panel links to an admin profile or its files redirect to the Users section.
 
 To disable this behavior, set the `hideAdminUsers` to `false`:
 
@@ -232,7 +237,7 @@ assignees:
   type: accounts
 ```
 
-Use Kirby's native `users` field when admin users should also be available.
+Use Kirby's native `userpicker` field when admin users should also be available.
 
 ## Cookie Consent Notification
 
