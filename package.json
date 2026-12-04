@@ -13,17 +13,17 @@
   ],
   "dependencies": {
     "@unseenco/taxi": "^2.0.0",
-    "alpinejs": "^3.17.5",
+    "alpinejs": "^3.17.6",
     "animated-scroll-to": "^2.3.2",
     "mergician": "^2.0.2",
     "vanilla-cookieconsent": "^3.3.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "glob": "^14.0.6",
+    "glob": "^15.0.0",
     "kirby-deploy": "^0.4.2",
     "tailwindcss": "^4.3.5",
-    "vite": "^8.3.8",
+    "vite": "^8.4.1",
     "vite-plugin-kirby": "^6.0.0"
   },
   "scripts": {
