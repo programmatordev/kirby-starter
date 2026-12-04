@@ -1,20 +1,25 @@
 title: Examples
 
+fields:
+  text:
+    type: textarea
+  accounts:
+    label: Accounts field
+    type: accounts
+    help: Admin users should not appear in the picker. Select a user, save, and reload to check that the selection was kept.
+  pages:
+    type: pagelist
+    blueprints:
+      - navigation
+      - consent
+
 columns:
   main:
     width: 2/3
     fields:
-      text:
-        type: textarea
-      accounts:
-        label: Accounts field
-        type: accounts
-        help: Admin users should not appear in the picker. Select a user, save, and reload to check that the selection was kept.
+      - text
+      - accounts
   sidebar:
     width: 1/3
-    sections:
-      pages:
-        type: pages
-        templates:
-          - navigation
-          - consent
+    fields:
+      - pages

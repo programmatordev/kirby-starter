@@ -1,21 +1,23 @@
 title: Default Page
 
+fields:
+  text:
+    type: textarea
+    size: huge
+  pages:
+    type: pagelist
+    blueprints: default
+  files:
+    type: filelist
+
 columns:
   main:
     width: 2/3
-    sections:
-      fields:
-        type: fields
-        fields:
-          text:
-            type: textarea
-            size: huge
+    fields:
+      - text
   sidebar:
     width: 1/3
-    sections:
-      pages:
-        type: pages
-        template: default
-      files:
-        type: files
+    fields:
+      - pages
+      - files
 
