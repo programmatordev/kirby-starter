@@ -1,14 +1,9 @@
 <?php
 
-return [
-    'accounts' => [
-        'extends' => 'users',
-        'props' => [
-            'query' => function(?string $query = null): string {
-                $query ??= 'kirby.users';
+use Programmatordev\PanelExtended\AccountsField;
 
-                return $query . '.filterBy("role", "!=", "admin")';
-            }
-        ]
-    ]
+require_once __DIR__ . '/fields/AccountsField.php';
+
+return [
+    'accounts' => AccountsField::class,
 ];

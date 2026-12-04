@@ -1,7 +1,7 @@
 panel.plugin("programmatordev/panel-extended", {
   fields: {
     accounts: {
-      extends: "k-users-field"
+      extends: "k-userpicker-field"
     }
   }
 });

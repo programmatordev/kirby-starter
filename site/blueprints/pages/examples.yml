@@ -6,6 +6,10 @@ columns:
     fields:
       text:
         type: textarea
+      accounts:
+        label: Accounts field
+        type: accounts
+        help: Admin users should not appear in the picker. Select a user, save, and reload to check that the selection was kept.
   sidebar:
     width: 1/3
     sections:
