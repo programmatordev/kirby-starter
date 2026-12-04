@@ -1,19 +1,19 @@
 # Roles
 role.admin.title: Admin
-role.admin.description: Tem acesso a todo o conteúdo e às ferramentas administrativas (exclusivo para programadores)
+role.admin.description: Acesso total. Reservado a programadores.
 role.owner.title: Owner
-role.owner.description: Tem acesso a todo o conteúdo
+role.owner.description: Pode gerir conteúdos e aceder à área de utilizadores, mas não às áreas de idiomas e do sistema.
 role.editor.title: Editor
-role.editor.description: Tem acesso a todo o conteúdo, excepto à gestão de utilizadores
+role.editor.description: Pode gerir conteúdos, mas não tem acesso às áreas de utilizadores, idiomas ou sistema.
 
 # Trackers
 trackers.page.title: Trackers
 trackers.page.notice: A notificação de consentimento de cookies adapta-se automaticamente aos trackers configurados nesta página. Reveja a configuração resultante de acordo com os requisitos legais e de privacidade do site.
-trackers.googleAnalyticsId.label: Google Analytics ID
+trackers.googleAnalyticsId.label: ID do Google Analytics
 trackers.googleAnalyticsId.help: Mais sobre o <a href="https://support.google.com/analytics/answer/12270356" target="_blank">Google Analytics</a>.
-trackers.googleAdsId.label: Google Ads ID
+trackers.googleAdsId.label: ID do Google Ads
 trackers.googleAdsId.help: Mais sobre o <a href="https://support.google.com/google-ads/answer/7548399" target="_blank">Google Ads</a>.
-trackers.metaPixelId.label: Meta Pixel ID
+trackers.metaPixelId.label: ID do Meta Pixel
 trackers.metaPixelId.help: Mais sobre o <a href="https://www.facebook.com/business/help/952192354843755?id=1205376682832142" target="_blank">Meta Pixel</a>.
 
 # Blueprints

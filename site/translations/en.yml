@@ -1,10 +1,10 @@
 # Roles
 role.admin.title: Admin
-role.admin.description: Has access to all content and administrative tools (exclusive for developers)
+role.admin.description: Full access. Reserved for developers.
 role.owner.title: Owner
-role.owner.description: Has access to all content
+role.owner.description: Can manage content and access the Users section, but not Languages or System.
 role.editor.title: Editor
-role.editor.description: Has access to all content, except users management
+role.editor.description: Can manage content, but cannot access the Users, Languages, or System sections.
 
 # Trackers
 trackers.page.title: Trackers

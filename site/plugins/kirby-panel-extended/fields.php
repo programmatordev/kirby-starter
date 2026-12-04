@@ -1,14 +1,11 @@
 <?php
 
-return [
-    'accounts' => [
-        'extends' => 'users',
-        'props' => [
-            'query' => function(?string $query = null): string {
-                $query ??= 'kirby.users';
+use Programmatordev\PanelExtended\AccountPickerField;
 
-                return $query . '.filterBy("role", "!=", "admin")';
-            }
-        ]
-    ]
+load([
+    AccountPickerField::class => 'fields/AccountPickerField.php',
+], __DIR__);
+
+return [
+    'accountpicker' => AccountPickerField::class,
 ];
