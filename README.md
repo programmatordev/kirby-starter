@@ -51,7 +51,18 @@ Before starting, install [DDEV](https://ddev.com/get-started/).
 
 **1. Get the project**
 
-Clone the repository, or download and extract it. If you download it, run `git init` in the extracted directory so the PHP lint and deployment checks can find project files.
+Clone the repository or download and extract the ZIP from GitHub.
+
+Alternatively, if you have Composer installed locally, you can create a project from [Packagist](https://packagist.org/packages/programmatordev/kirby-starter):
+
+```bash
+composer create-project programmatordev/kirby-starter my-project --no-install --ignore-platform-req=php
+```
+
+- `--no-install` downloads the starter without installing its dependencies. In step 2, Composer installs them inside DDEV and checks the project's PHP and extension requirements.
+- `--ignore-platform-req=php` prevents Composer from selecting an older starter release based on your local PHP version. DDEV provides the PHP version the project runs on.
+
+If you used the ZIP or Composer, run `git init` in the project directory so the PHP lint and deployment checks can find project files.
 
 **2. Start DDEV and install the dependencies**
 
@@ -74,10 +85,20 @@ cp .env.example .env
 ddev kirby starter:generate-secrets
 ```
 
-**4. Start development**
+**4. Prepare the frontend assets**
+
+Run one of the following commands before opening the site. `ddev npm ci` installs dependencies but doesn't build the assets. Without a running Vite server or a previous build, Kirby can't find the asset manifest (`build/.vite/manifest.json`).
+
+For development, start Vite and leave it running. Kirby loads assets directly from the server without using a manifest:
 
 ```bash
 ddev npm run dev
+```
+
+To preview the site without keeping Vite running, build the assets and generate the manifest instead:
+
+```bash
+ddev npm run build
 ```
 
 **5. Remove the demo (optional)**
